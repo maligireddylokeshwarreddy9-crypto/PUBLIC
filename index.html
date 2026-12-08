@@ -1,0 +1,723 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lokeshwar Reddy - Student Portfolio">
+    <title>Lokeshwar Reddy | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* COMPANY CARDS */
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 30px 0 55px;
+        }
+
+        .company-card {
+            min-height: 155px;
+            padding: 25px 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 12px;
+            background: linear-gradient(145deg, #172440, #10182d);
+            border: 1px solid rgba(168, 85, 247, 0.25);
+            border-radius: 15px;
+            transition: 0.3s ease;
+        }
+
+        .company-card:hover {
+            transform: translateY(-7px);
+            border-color: #22d3ee;
+            box-shadow: 0 12px 30px rgba(34, 211, 238, 0.1);
+        }
+
+        .company-card img {
+            width: 65px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .company-card h4 {
+            color: #f4f6ff;
+            font-family: 'Manrope', sans-serif;
+            font-size: 15px;
+        }
+
+        .company-heading {
+            color: #22d3ee;
+            font-family: 'Manrope', sans-serif;
+            font-size: 23px;
+            margin: 25px 0 10px;
+        }
+
+        .company-description {
+            color: #a6b0c8;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .goal-slide {
+            margin-bottom: 25px;
+        }
+
+        .goal-slide .goal-number {
+            color: #a855f7;
+        }
+
+        .vision-slide {
+            margin-top: 25px;
+        }
+
+        .company-fallback {
+            display: none;
+            color: #22d3ee;
+            font-weight: 800;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .company-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .company-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+        <a href="#home" class="logo">LOKESH<span>WAR.</span></a>
+
+        <button class="menu-btn"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#interests">Interests</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#goals">Goals</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- ================= HOME ================= -->
+
+    <section class="home section" id="home">
+
+        <div class="home-content">
+
+            <p class="section-kicker">
+                STUDENT PORTFOLIO
+            </p>
+
+            <h1>
+                Hello, I'm
+                <span>Lokeshwar Reddy</span>
+            </h1>
+
+            <h2>LEARNER • DREAMER • ACHIEVER</h2>
+
+            <p>
+                I am a dedicated and motivated individual with a strong
+                desire to learn and grow. I strive for excellence in
+                everything I do and am always eager to take on new
+                challenges. My goal is to build a successful career
+                and make a positive impact in the world.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#about" class="btn">Explore More</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+        </div>
+
+        <div class="home-image">
+            <div class="image-frame">
+                <img
+                    src="lokeshwar-profile.jpeg"
+                    alt="Lokeshwar Reddy"
+                    class="profile-pic"
+                >
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT ME ================= -->
+
+    <section class="section" id="about">
+
+        <p class="section-kicker">GET TO KNOW ME</p>
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <div class="about-content">
+
+            <p>
+                I am a dedicated and motivated student with a strong
+                desire to learn and grow. I enjoy solving problems,
+                working in teams, and taking on new challenges.
+            </p>
+
+            <p>
+                I believe in continuous learning, developing new
+                abilities, and making the best use of every opportunity.
+                I aspire to build a successful career and contribute
+                positively to society.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EDUCATION ================= -->
+
+    <section class="section" id="education">
+
+        <p class="section-kicker">MY LEARNING JOURNEY</p>
+
+        <h2 class="section-title">
+            My <span>Education</span>
+        </h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+
+                <span class="card-index">01</span>
+
+                <h3>School Education</h3>
+
+                <p><strong>Montfort School CBSE</strong></p>
+
+                <p>School Education</p>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <span class="card-index">02</span>
+
+                <h3>Intermediate</h3>
+
+                <p><strong>Narayana Junior College</strong></p>
+
+                <p>Mathematics, Physics and Chemistry (MPC)</p>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <span class="card-index">03</span>
+
+                <h3>Higher Education</h3>
+
+                <p><strong>Lovely Professional University</strong></p>
+
+                <p>Pursuing B.Tech</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SKILLS ================= -->
+
+    <section class="section" id="skills">
+
+        <p class="section-kicker">MY ABILITIES</p>
+
+        <h2 class="section-title">
+            My <span>Skills</span>
+        </h2>
+
+        <div class="skills-container">
+
+            <!-- TECHNICAL SKILLS -->
+
+            <div class="skill-card">
+
+                <h3>Technical Skills</h3>
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>c</span>
+                    <span>c++</span>
+                    <span>Splashboard</span>
+                    <span>Arduino</span>
+                </div>
+            </div>
+
+                
+            </div>
+
+
+            <!-- PROFESSIONAL SKILLS -->
+
+            <div class="skill-card">
+
+                <h3>Professional Skills</h3>
+
+                <div class="skill-tags">
+                    <span>Communication</span>
+                    <span>Problem Solving</span>
+                    <span>Time Management</span>
+                    <span>Teamwork</span>
+                    <span>Adaptability</span>
+                    <span>Leadership</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECTS ================= -->
+
+    <section class="section" id="projects">
+
+        <p class="section-kicker">MY PRACTICAL WORK</p>
+
+        <h2 class="section-title">
+            My <span>Projects</span>
+        </h2>
+
+        <div class="projects-container">
+
+             <!-- PROJECT 1 -->
+
+
+            <div class="project-card">
+
+                <div class="project-symbol">🏫</div>
+
+                <span class="project-status">PROJECT 01</span>
+
+                <h3>Smart Classroom System</h3>
+
+            <p>
+                A smart classroom project focused on creating
+                a technology-enabled learning environment and
+                improving classroom experiences through
+                intelligent solutions.
+            </p>
+
+            <div class="project-tags">
+                <span>Smart System</span>
+                <span>Technology</span>
+            </div>
+
+
+         </div>
+
+        
+ 
+          <!-- PROJECT 2 -->
+
+          <div class="project-card">
+
+            <div class="project-symbol">🦾</div>
+
+            <span class="project-status">PROJECT 02</span>
+
+            <h3>Robotic Arm</h3>
+
+            <p>
+                A robotics project focused on a robotic arm
+                system, exploring mechanical movement,
+                automation, and practical applications
+                of robotics.
+            </p>
+
+            <div class="project-tags">
+                <span>Robotics</span>
+                <span>Automation</span>
+            </div>
+
+         </div>
+
+        
+        </div>
+
+    </section>
+
+
+    <!-- ================= INTERESTS ================= -->
+
+    <section class="section" id="interests">
+
+        <p class="section-kicker">WHAT I ENJOY</p>
+
+        <h2 class="section-title">
+            My <span>Interests</span>
+        </h2>
+
+        <div class="interests-container">
+
+            <div class="interest-card">
+                <span>📚</span>
+                <h3>Reading Books</h3>
+            </div>
+
+            <div class="interest-card">
+                <span>💻</span>
+                <h3>Coding & Technology</h3>
+            </div>
+
+            <div class="interest-card">
+                <span>🏀</span>
+                <h3>Playing Sports</h3>
+            </div>
+
+            <div class="interest-card">
+                <span>🎵</span>
+                <h3>Listening to Music</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+
+    <section class="section" id="achievements">
+
+        <p class="section-kicker">MY PROGRESS</p>
+
+        <h2 class="section-title">
+            Achievements & <span>Growth</span>
+        </h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+
+                <span class="card-index">01</span>
+
+                <h3>Continuous Improvement</h3>
+
+                <p>
+                    Always strive to improve and achieve my goals.
+                </p>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <span class="card-index">02</span>
+
+                <h3>Active Participation</h3>
+
+                <p>
+                    Participate actively in academic and
+                    co-curricular activities.
+                </p>
+
+            </div>
+
+
+            <div class="education-card">
+
+                <span class="card-index">03</span>
+
+                <h3>Positive Attitude</h3>
+
+                <p>
+                    Quick learner with a positive attitude.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GOALS ================= -->
+
+    <section class="section goals" id="goals">
+
+        <p class="section-kicker">MY FUTURE ASPIRATIONS</p>
+
+        <h2 class="section-title">
+            My <span>Goals & Vision</span>
+        </h2>
+
+
+        <!-- FIRST SLIDE: MY GOAL -->
+
+        <div class="goal-slide">
+
+            <div class="goal-number">01</div>
+
+            <h3>My Goal</h3>
+
+            <p>
+                To build a successful career and contribute positively
+                to society through innovation and hard work.
+            </p>
+
+            <h4 class="company-heading">
+                Companies I Aspire to Work With
+            </h4>
+
+            <p class="company-description">
+                My ambition is to learn from and grow within leading
+                global technology and semiconductor companies.
+            </p>
+
+
+            <!-- SIX COMPANY LOGOS -->
+
+            <div class="company-grid">
+
+                <!-- NVIDIA -->
+
+                <div class="company-card">
+
+                    <img
+                        src="https://cdn.simpleicons.org/nvidia/76B900"
+                        alt="NVIDIA logo"
+                        loading="lazy"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='block';"
+                    >
+
+                    <span class="company-fallback">NVIDIA</span>
+
+                    <h4>NVIDIA</h4>
+
+                </div>
+
+
+                <!-- TSMC -->
+
+                <div class="company-card">
+
+                    <img
+                        src="https://cdn.simpleicons.org/tsmc/22D3EE"
+                        alt="TSMC logo"
+                        loading="lazy"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='block';"
+                    >
+
+                    <span class="company-fallback">TSMC</span>
+
+                    <h4>TSMC</h4>
+
+                </div>
+
+
+                <!-- SAMSUNG -->
+
+                <div class="company-card">
+
+                    <img
+                        src="https://cdn.simpleicons.org/samsung/1428A0"
+                        alt="Samsung logo"
+                        loading="lazy"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='block';"
+                    >
+
+                    <span class="company-fallback">SAMSUNG</span>
+
+                    <h4>Samsung Electronics</h4>
+
+                </div>
+
+
+                <!-- INTEL -->
+
+                <div class="company-card">
+
+                    <img
+                        src="https://cdn.simpleicons.org/intel/0071C5"
+                        alt="Intel logo"
+                        loading="lazy"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='block';"
+                    >
+
+                    <span class="company-fallback">INTEL</span>
+
+                    <h4>Intel</h4>
+
+                </div>
+
+
+                <!-- BROADCOM -->
+
+                <div class="company-card">
+
+                    <img
+                        src="https://cdn.simpleicons.org/broadcom/FFFFFF"
+                        alt="Broadcom logo"
+                        loading="lazy"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='block';"
+                    >
+
+                    <span class="company-fallback">BROADCOM</span>
+
+                    <h4>Broadcom</h4>
+
+                </div>
+
+
+                <!-- QUALCOMM -->
+
+                <div class="company-card">
+
+                    <img
+                        src="https://cdn.simpleicons.org/qualcomm/3253DC"
+                        alt="Qualcomm logo"
+                        loading="lazy"
+                        onerror="this.style.display='none';this.nextElementSibling.style.display='block';"
+                    >
+
+                    <span class="company-fallback">QUALCOMM</span>
+
+                    <h4>Qualcomm</h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SECOND SLIDE: MY VISION -->
+
+        <div class="vision-slide">
+
+            <div class="goal-number">02</div>
+
+            <h3>My Vision</h3>
+
+            <p>
+                To become a skilled professional and lifelong learner,
+                creating opportunities for growth and making
+                a difference.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section class="section" id="contact">
+
+        <p class="section-kicker">LET'S CONNECT</p>
+
+        <h2 class="section-title">
+            Contact <span>Me</span>
+        </h2>
+
+        <div class="contact-content">
+
+            <div class="contact-row">
+                <span class="contact-label">Name</span>
+                <p>Lokeshwar Reddy</p>
+            </div>
+
+
+            <div class="contact-row">
+                <span class="contact-label">Phone</span>
+                <p>7013830822</p>
+            </div>
+
+            <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <p>
+                    <a href="mailto:lokeshwarreddymaligireddy@gmail.com">
+                        lokeshwarreddymaligireddy@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <div class="contact-row">
+                <span class="contact-label">Location</span>
+                <p>India</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= THANK YOU ================= -->
+
+    <section class="thankyou">
+
+        <p class="section-kicker">THE JOURNEY CONTINUES</p>
+
+        <h2>Thank <span>You!</span></h2>
+
+        <p>
+            Thank you for visiting my portfolio.
+            Keep learning, dreaming and achieving.
+        </p>
+
+        <a href="#home" class="btn">Back to Top ↑</a>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            © <span class="footer-year"></span>
+            Lokeshwar Reddy. All Rights Reserved.
+        </p>
+
+        <p>LEARNER • DREAMER • ACHIEVER</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
